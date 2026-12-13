@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games by Module Six: Conduit, Glide and Tally</title>
-<meta name="description" content="Free games from Module Six. Conduit, a daily route puzzle, Glide: Animal Golf, a launch-and-land golf game, and Tally, a counting card game. Play in your browser or on iPhone.">
+<meta name="description" content="Free games from Module Six: Conduit, a daily route puzzle; Glide: Animal Golf; Tally, a counting card game; Hangers, a coin-sliding game; and Crossroll, a dice grid duel. Play in your browser or join the iPhone beta.">
 <meta name="theme-color" content="#0B1626">
-<meta property="og:title" content="Games by Module Six: Conduit, Glide and Tally">
-<meta property="og:description" content="Conduit is a free daily route puzzle for iPhone from Module Six. Turn the pipes, join the two arrows, and beat par. One puzzle a day, the same for everyone.">
+<meta property="og:title" content="Games by Module Six: Conduit, Glide, Tally, Hangers and Crossroll">
+<meta property="og:description" content="Small, free games from Module Six. Play them in your browser now, or join the iPhone beta.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://modulesix.co.uk/games">
 <link rel="canonical" href="https://modulesix.co.uk/games">
@@ -301,6 +301,8 @@
   .game{display:grid;grid-template-columns:132px 1fr;gap:34px;align-items:start;background:#fff;border:1px solid var(--line-light);border-radius:18px;padding:34px;}
   .game img{width:132px;height:132px;border-radius:28px;box-shadow:0 10px 30px rgba(11,37,89,.18);}
   .game h2{color:var(--ink);margin:0 0 4px;}
+  .game .tagline{font-family:"Fraunces",Georgia,serif;font-size:20px;line-height:1.3;color:#9A7325;margin:2px 0 10px;font-weight:600;}
+  .game .beta-wait{display:inline-flex;align-items:center;padding:12px 20px;border:1px dashed #c9d1dc;border-radius:10px;font-size:15px;color:#7a8699;}
   .game .tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#7a8699;font-weight:700;}
   .game p{color:#46566e;font-size:17px;margin:14px 0 0;}
   .game ul{color:#46566e;font-size:16px;margin:16px 0 0;padding-left:20px;line-height:1.7;}
@@ -390,6 +392,7 @@
       <img src="/assets/games/conduit-icon.png" alt="Conduit app icon: a glowing route through a grid of pipes" width="132" height="132">
       <div>
         <h2 class="section-lede">Conduit</h2>
+        <p class="tagline">One puzzle a day. The same for everyone.</p>
         <span class="tag">Daily puzzle &middot; iPhone and browser</span>
         <p>Turn the pipes and join the two arrows. There is one puzzle a day, the same for everyone, with a par to beat and a new rule every season.</p>
         <ul>
@@ -409,6 +412,7 @@
       <img src="/assets/games/glide-icon.png" alt="Glide app icon: an otter in a brass bobble hat flying over a green hill towards a flag" width="132" height="132">
       <div>
         <h2 class="section-lede">Glide: Animal Golf</h2>
+        <p class="tagline">Pull back, let go, and get it home under par.</p>
         <span class="tag">Launch golf &middot; iPhone and browser</span>
         <p>Pull back and let go to launch an animal across the course, then shoot again from wherever it stops until it is home. Get there in as few shots as you can.</p>
         <ul>
@@ -420,6 +424,7 @@
         </ul>
         <div class="play">
           <a class="btn btn-primary" href="/games/glide/">Play in your browser</a>
+          <a class="btn btn-ghost" href="https://testflight.apple.com/join/gdj7KP6k" target="_blank" rel="noopener">Join the iPhone beta</a>
           <span class="soon">On the App Store from 1 January 2027. Best played with your phone turned sideways.</span>
         </div>
       </div>
@@ -428,6 +433,7 @@
       <img src="/assets/games/tally-icon.png" alt="Tally app icon: a playing card marked with a five-bar tally gate, in front of a second card face down on green felt" width="132" height="132">
       <div>
         <h2 class="section-lede">Tally</h2>
+        <p class="tagline">Make 15, make 31, and dodge the Queen of Spades.</p>
         <span class="tag">Card game &middot; iPhone and browser</span>
         <p>Lay a card and add it to the count. Make 15 or 31 to score, never go over 31, and if none of your cards fit, the pile is yours to keep. Don't get stuck with the Queen of Spades.</p>
         <ul>
@@ -439,6 +445,7 @@
         </ul>
         <div class="play">
           <a class="btn btn-primary" href="/games/tally/">Play in your browser</a>
+          <a class="btn btn-ghost" href="https://testflight.apple.com/join/fYTHYVx7" target="_blank" rel="noopener">Join the iPhone beta</a>
           <span class="soon">Coming to iPhone.</span>
         </div>
       </div>
@@ -447,6 +454,7 @@
       <img src="/assets/games/hangers-icon.png" alt="Hangers app icon: a copper coin hanging over the brass edge of a wooden pub table, with a silver coin short of it" width="132" height="132">
       <div>
         <h2 class="section-lede">Hangers</h2>
+        <p class="tagline">Leave it hanging. Knock theirs off.</p>
         <span class="tag">Coin sliding &middot; Browser, iPhone soon</span>
         <p>Slide coins up a pub table and leave them hanging over the far edge without falling off. Every coin left hanging earns you a slide at the target, where the coin nearest the button scores. Knock the other player&rsquo;s hanger off and they lose theirs.</p>
         <ul>
@@ -457,7 +465,27 @@
         </ul>
         <div class="play">
           <a class="btn btn-primary" href="/games/hangers/">Play in your browser</a>
-          <span class="soon">Coming to iPhone.</span>
+          <span class="beta-wait">iPhone beta opening soon</span>
+        </div>
+      </div>
+    </div>
+    <div class="game reveal" id="crossroll" style="margin-top:24px;">
+      <img src="/assets/games/crossroll-icon.png" alt="Crossroll app icon: nine dice showing six, set in a cross on a green grid inside a wooden frame" width="132" height="132">
+      <div>
+        <h2 class="section-lede">Crossroll</h2>
+        <p class="tagline">Same dice. Better placer wins.</p>
+        <span class="tag">Dice game &middot; Browser, iPhone soon</span>
+        <p>Roll the dice and place them on a five by five grid. Every row, every column and both diagonals score as a poker hand. Both players get exactly the same dice, so luck evens out and the better placer wins.</p>
+        <ul>
+          <li>Five of a kind is a Square, worth 50. Diagonals score double.</li>
+          <li>Play four computer opponents, or pass one phone between friends.</li>
+          <li>Table Mode: roll real dice and let your phone keep the grids and the scores.</li>
+          <li>On iPhone, play a friend or a Quick Match online, with a made-up name and no chat.</li>
+          <li>Your games stay on your device. Online matches use only the made-up name and the dice you place. Module Six collects no personal data.</li>
+        </ul>
+        <div class="play">
+          <a class="btn btn-primary" href="/games/crossroll/">Play in your browser</a>
+          <span class="beta-wait">iPhone beta opening soon</span>
         </div>
       </div>
     </div>
