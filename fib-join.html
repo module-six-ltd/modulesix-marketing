@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a game of Fib</title>
+<meta name="description" content="Someone has invited you to a game of Fib, the bluffing card game from Module Six.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0A1A">
+<link rel="stylesheet" href="css/fonts.css">
+<style>
+  body{margin:0;min-height:100vh;background:linear-gradient(#1F1446,#0B0A1A 60%);color:#F5F2FF;font-family:"Hanken Grotesk",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:17px;line-height:1.6;display:flex;align-items:center;justify-content:center;}
+  main{max-width:440px;padding:32px 24px;text-align:center;}
+  h1{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:56px;margin:0;}
+  .code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:30px;letter-spacing:.2em;margin:18px 0;padding:14px;border:1.5px solid #2E2A55;border-radius:14px;background:#16142B;}
+  a.button{display:block;margin:12px 0;padding:14px 20px;border-radius:14px;font-weight:800;text-decoration:none;}
+  .primary{background:#FF6FB1;color:#0B0A1A;}
+  .secondary{border:1.5px solid #2E2A55;color:#F5F2FF;}
+  .muted{color:#9B95C9;font-size:15px;}
+</style>
+</head>
+<body>
+<main>
+  <h1>Fib</h1>
+  <p>You have been invited to a game of Fib, the bluffing card game.</p>
+  <div class="code" id="code">--------</div>
+  <a class="button primary" id="open" href="#">Open in Fib</a>
+  <a class="button secondary" href="/games">Get Fib</a>
+  <p class="muted">No app yet? Get Fib, then type the code above under Play a friend. The code works once, for 24 hours.</p>
+  <p class="muted">A game by Module Six</p>
+</main>
+<script>
+  (function () {
+    var c = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
+    if (!/^[A-Z0-9]{8}$/.test(c)) { document.getElementById('code').textContent = 'No code'; document.getElementById('open').style.display = 'none'; return; }
+    document.getElementById('code').textContent = c;
+    document.getElementById('open').href = 'fib://join/' + c;
+  })();
+</script>
+</body>
+</html>

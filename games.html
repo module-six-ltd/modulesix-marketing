@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Games by Module Six: Conduit, a daily route puzzle</title>
-<meta name="description" content="Conduit is a free daily route puzzle for iPhone from Module Six. Turn the pipes, join the two arrows, and beat par. One puzzle a day, the same for everyone.">
+<title>Games by Module Six: Conduit and Glide</title>
+<meta name="description" content="Free games from Module Six. Conduit, a daily route puzzle, and Glide: Animal Golf, a launch-and-land golf game. Play in your browser or on iPhone.">
 <meta name="theme-color" content="#0B1626">
-<meta property="og:title" content="Games by Module Six: Conduit, a daily route puzzle">
+<meta property="og:title" content="Games by Module Six: Conduit and Glide">
 <meta property="og:description" content="Conduit is a free daily route puzzle for iPhone from Module Six. Turn the pipes, join the two arrows, and beat par. One puzzle a day, the same for everyone.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://modulesix.co.uk/games">
@@ -306,6 +306,8 @@
   .game ul{color:#46566e;font-size:16px;margin:16px 0 0;padding-left:20px;line-height:1.7;}
   .game .play{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:24px;}
   .game .soon{font-size:14px;color:#7a8699;}
+  .game .btn-ghost{color:var(--ink);border-color:#c9d1dc;}
+  .game .btn-ghost:hover{color:var(--ink);border-color:var(--brass);}
   @media (max-width:640px){.game{grid-template-columns:1fr;padding:24px;gap:20px;}.game img{width:96px;height:96px;border-radius:22px;}}
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -378,7 +380,7 @@
   <div class="wrap" style="max-width:880px;">
     <p class="eyebrow reveal">Games by Module Six</p>
     <h1 class="reveal" style="font-size:clamp(36px,5vw,60px);">Small games, <span class="em">built properly</span>.</h1>
-    <p class="hero-sub reveal" style="max-width:46ch;">Quick daily puzzles from the team behind Module Six. Free to play, with nothing to sign up for.</p>
+    <p class="hero-sub reveal" style="max-width:46ch;">Quick games from the team behind Module Six. Free to play in your browser or on iPhone, with nothing to sign up for.</p>
   </div>
 </section>
 
@@ -388,7 +390,7 @@
       <img src="/assets/games/conduit-icon.png" alt="Conduit app icon: a glowing route through a grid of pipes" width="132" height="132">
       <div>
         <h2 class="section-lede">Conduit</h2>
-        <span class="tag">Daily puzzle &middot; iPhone</span>
+        <span class="tag">Daily puzzle &middot; iPhone and browser</span>
         <p>Turn the pipes and join the two arrows. There is one puzzle a day, the same for everyone, with a par to beat and a new rule every season.</p>
         <ul>
           <li>Tap a tile to turn it. Every tap counts.</li>
@@ -397,8 +399,27 @@
           <li>Your results stay on your phone. Conduit collects no personal data.</li>
         </ul>
         <div class="play">
-          <a class="btn btn-primary" href="https://testflight.apple.com/join/xWka7vuB" target="_blank" rel="noopener">Join the iPhone beta</a>
-          <span class="soon">On the App Store from 1 March 2027.</span>
+          <a class="btn btn-primary" href="/games/conduit/">Play in your browser</a>
+          <a class="btn btn-ghost" href="https://testflight.apple.com/join/xWka7vuB" target="_blank" rel="noopener">Join the iPhone beta</a>
+          <span class="soon">On the App Store from 1 January 2027.</span>
+        </div>
+      </div>
+    </div>
+    <div class="game reveal" id="glide" style="margin-top:24px;">
+      <img src="/assets/games/glide-icon.png" alt="Glide app icon: an otter in a brass bobble hat flying over a green hill towards a flag" width="132" height="132">
+      <div>
+        <h2 class="section-lede">Glide: Animal Golf</h2>
+        <span class="tag">Launch golf &middot; iPhone and browser</span>
+        <p>Pull back and let go to launch an animal across the course, then shoot again from wherever it stops until it is home. Get there in as few shots as you can.</p>
+        <ul>
+          <li>Four worlds: otters on grass, warthogs on sticky mud, bouncing hedgehogs and penguins on ice.</li>
+          <li>Par for every level, and up to three stars for beating it.</li>
+          <li>The spring world is free, and plays in your browser too.</li>
+          <li>Your progress stays on your device. Glide collects no personal data.</li>
+        </ul>
+        <div class="play">
+          <a class="btn btn-primary" href="/games/glide/">Play in your browser</a>
+          <span class="soon">On the App Store from 1 January 2027. Best played with your phone turned sideways.</span>
         </div>
       </div>
     </div>
